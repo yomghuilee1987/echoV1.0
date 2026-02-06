@@ -1,0 +1,246 @@
+/**
+ * ========================================
+ * Echo (回响) - 主题变量系统
+ * ========================================
+ * 
+ * 【重要规则】
+ * 1. 代码中严禁出现 #FF5500 这类硬编码颜色
+ * 2. 所有颜色、尺寸、间距必须使用本文件定义的变量
+ * 3. 后期高保真UI替换时，只需修改此文件即可
+ * 
+ * 【命名规范】
+ * - 颜色: $color-{用途}-{状态}
+ * - 间距: $spacing-{尺寸}
+ * - 圆角: $radius-{用途}
+ * - 字号: $font-size-{用途}
+ * - 阴影: $shadow-{强度}
+ * - 动画: $duration-{速度}
+ * 
+ * 【使用示例】
+ * background-color: $color-primary;  ✅
+ * background-color: #FF6B6B;         ❌ 禁止
+ */
+
+/* ========================================
+ * 🎨 品牌色系 (Brand Colors)
+ * ======================================== */
+
+// 主色调 - 映射到核心交互紫
+$color-primary: var(--accent-color);
+$color-primary-light: var(--accent-color); // 简化映射
+$color-primary-dark: var(--accent-color);
+
+// 辅助色 - 映射到金色点缀
+$color-secondary: var(--highlight);
+$color-secondary-light: var(--highlight);
+$color-secondary-dark: var(--highlight);
+
+// 强调色
+$color-accent: var(--highlight);
+
+// 成功/匹配色
+$color-success: var(--success-color);
+$color-matched: var(--success-color);
+
+// 警告色
+$color-warning: #F0AD4E;
+
+// 错误色
+$color-error: #DD524D;
+
+/* ========================================
+ * 😊 心情颜色系统 (Mood Colors)
+ * ======================================== */
+
+// 保持原样或根据深色模式微调，暂时维持高亮色
+$color-mood-happy: #FFD93D;
+$color-mood-emo: #6C7A89;
+$color-mood-calm: #DFE6E9;
+$color-mood-expect: #E056FD;
+$color-mood-none: rgba(255, 255, 255, 0.1); // 改为半透明
+
+/* ========================================
+ * 📝 文字颜色 (Text Colors)
+ * ======================================== */
+
+$color-text-primary: var(--text-main); // 主要文字
+$color-text-secondary: var(--text-sub); // 次要文字
+$color-text-placeholder: rgba(148, 163, 184, 0.5); // 占位符
+$color-text-inverse: #FFFFFF; // 反色文字
+$color-text-disabled: rgba(255, 255, 255, 0.2); // 禁用态
+
+/* ========================================
+ * 🖼️ 背景颜色 (Background Colors)
+ * ======================================== */
+
+$color-bg-page: var(--bg-color); // 页面背景
+$color-bg-card: var(--card-bg); // 卡片背景
+$color-bg-input: rgba(0, 0, 0, 0.2); // 输入框背景（深色模式下）
+$color-bg-mask: rgba(0, 0, 0, 0.7); // 遮罩层
+$color-bg-hover: rgba(255, 255, 255, 0.1); // 悬停/点击态
+
+/* ========================================
+ * 🔲 边框与分割线 (Borders)
+ * ======================================== */
+
+$color-border-light: rgba(255, 255, 255, 0.1);
+$color-border-normal: rgba(255, 255, 255, 0.1);
+$color-divider: rgba(255, 255, 255, 0.1);
+
+/* ========================================
+ * 📏 间距系统 (Spacing)
+ * ======================================== */
+
+$spacing-xs: 8rpx; // 超小间距
+$spacing-sm: 16rpx; // 小间距
+$spacing-standard: 24rpx; // 标准间距
+$spacing-md: 24rpx; // 中间距 (等同 standard)
+$spacing-lg: 32rpx; // 大间距
+$spacing-xl: 48rpx; // 超大间距
+
+/* ========================================
+ * 🔘 圆角系统 (Border Radius)
+ * ======================================== */
+
+$radius-sm: 8rpx; // 小圆角
+$radius-standard: 16rpx; // 标准圆角
+$radius-card: 16rpx; // 卡片圆角
+$radius-lg: 24rpx; // 大圆角
+$radius-xl: 32rpx; // 超大圆角
+$radius-round: 9999rpx; // 药丸形/全圆
+
+/* ========================================
+ * 🔤 字号系统 (Font Sizes)
+ * ======================================== */
+
+$font-size-xs: 22rpx; // 超小字（辅助说明）
+$font-size-sm: 24rpx; // 小字（次要信息）
+$font-size-standard: 28rpx; // 标准字（正文）
+$font-size-md: 28rpx; // 中字 (等同 standard)
+$font-size-lg: 32rpx; // 大字（小标题）
+$font-size-xl: 36rpx; // 超大字（标题）
+$font-size-xxl: 44rpx; // 超超大字（页面大标题）
+
+/* ========================================
+ * 🌑 阴影系统 (Shadows)
+ * 
+ * 【后期可替换为发光效果或其他视觉效果】
+ * ======================================== */
+
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.05);
+$shadow-standard: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+
+/* ========================================
+ * ⏱️ 动画时长 (Animation Duration)
+ * 
+ * 【转场动画调参请修改此处】
+ * ======================================== */
+
+$duration-fast: 150ms;
+$duration-standard: 300ms;
+$duration-slow: 500ms;
+
+// 转场动画专用（较慢，适合页面切换）
+$duration-transition: 400ms;
+
+/* ========================================
+ * 📚 层级系统 (Z-Index)
+ * ======================================== */
+
+$zindex-dropdown: 100;
+$zindex-sticky: 200;
+$zindex-fixed: 300;
+$zindex-modal: 400;
+$zindex-toast: 500;
+
+/* ========================================
+ * 🎭 主题配置 Map (Theme Config)
+ * 
+ * 用于 JS 中获取主题变量
+ * ======================================== */
+
+// 心情颜色映射表
+$mood-colors: (
+    'happy': $color-mood-happy,
+    'emo': $color-mood-emo,
+    'calm': $color-mood-calm,
+    'expect': $color-mood-expect,
+    'none': $color-mood-none
+);
+
+// 获取心情颜色的函数
+@function get-mood-color($mood) {
+    @return map-get($mood-colors, $mood);
+}
+
+/* ========================================
+ * 🔄 向后兼容别名 (Legacy Aliases)
+ * 
+ * 旧变量名兼容，逐步迁移后可删除
+ * ======================================== */
+
+$echo-primary: $color-primary;
+$echo-primary-light: $color-primary-light;
+$echo-primary-dark: $color-primary-dark;
+$echo-secondary: $color-secondary;
+$echo-secondary-light: $color-secondary-light;
+$echo-secondary-dark: $color-secondary-dark;
+$echo-accent: $color-accent;
+$echo-success: $color-success;
+$echo-matched: $color-matched;
+
+$echo-text-primary: $color-text-primary;
+$echo-text-secondary: $color-text-secondary;
+$echo-text-placeholder: $color-text-placeholder;
+$echo-text-inverse: $color-text-inverse;
+$echo-text-disabled: $color-text-disabled;
+
+$echo-bg-page: $color-bg-page;
+$echo-bg-card: $color-bg-card;
+$echo-bg-input: $color-bg-input;
+$echo-bg-mask: $color-bg-mask;
+
+$echo-border-light: $color-border-light;
+$echo-border-normal: $color-border-normal;
+$echo-divider: $color-divider;
+
+$echo-radius-sm: $radius-sm;
+$echo-radius-md: $radius-standard;
+$echo-radius-lg: $radius-lg;
+$echo-radius-xl: $radius-xl;
+$echo-radius-round: $radius-round;
+
+$echo-spacing-xs: $spacing-xs;
+$echo-spacing-sm: $spacing-sm;
+$echo-spacing-md: $spacing-md;
+$echo-spacing-lg: $spacing-lg;
+$echo-spacing-xl: $spacing-xl;
+
+$echo-font-xs: $font-size-xs;
+$echo-font-sm: $font-size-sm;
+$echo-font-md: $font-size-md;
+$echo-font-lg: $font-size-lg;
+$echo-font-xl: $font-size-xl;
+$echo-font-xxl: $font-size-xxl;
+
+$echo-shadow-sm: $shadow-sm;
+$echo-shadow-md: $shadow-md;
+$echo-shadow-lg: $shadow-lg;
+
+$echo-duration-fast: $duration-fast;
+$echo-duration-normal: $duration-standard;
+$echo-duration-slow: $duration-slow;
+
+$echo-zindex-dropdown: $zindex-dropdown;
+$echo-zindex-sticky: $zindex-sticky;
+$echo-zindex-fixed: $zindex-fixed;
+$echo-zindex-modal: $zindex-modal;
+$echo-zindex-toast: $zindex-toast;
+
+// 心情颜色兼容
+$mood-happy: $color-mood-happy;
+$mood-emo: $color-mood-emo;
+$mood-calm: $color-mood-calm;
+$mood-expect: $color-mood-expect;

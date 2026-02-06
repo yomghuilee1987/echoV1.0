@@ -1,0 +1,17 @@
+{
+    "name": "get-partner-diaries",
+    "version": "1.0.0",
+    "description": "Echo - 获取匹配伙伴的历史日记（时光长廊）",
+    "main": "index.js",
+    "keywords": [
+        "echo",
+        "partner",
+        "diaries",
+        "memory-lane"
+    ],
+    "author": "Echo Team",
+    "license": "MIT",
+    "dependencies": {
+        "wx-server-sdk": "latest"
+    }
+}

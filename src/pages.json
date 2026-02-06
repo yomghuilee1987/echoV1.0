@@ -1,0 +1,133 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "回响",
+				"navigationBarBackgroundColor": "#0F172A",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/plaza/plaza",
+			"style": {
+				"navigationBarTitleText": "广场",
+				"navigationBarBackgroundColor": "#0F172A",
+				"navigationBarTextStyle": "white",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/diary/write",
+			"style": {
+				"navigationBarTitleText": "写日记"
+			}
+		},
+		{
+			"path": "pages/diary/list",
+			"style": {
+				"navigationBarTitleText": "我的日记"
+			}
+		},
+		{
+			"path": "pages/match/input",
+			"style": {
+				"navigationBarTitleText": "寻找回响"
+			}
+		},
+		{
+			"path": "pages/match/result",
+			"style": {
+				"navigationBarTitleText": "匹配结果"
+			}
+		},
+		{
+			"path": "pages/match/memory-lane",
+			"style": {
+				"navigationBarTitleText": "时光长廊",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/match/contact",
+			"style": {
+				"navigationBarTitleText": "寻找回响"
+			}
+		},
+		{
+			"path": "pages/match/share",
+			"style": {
+				"navigationBarTitleText": "匿名告白"
+			}
+		},
+		{
+			"path": "pages/match/tags",
+			"style": {
+				"navigationBarTitleText": "共同记忆"
+			}
+		},
+		{
+			"path": "pages/match/landing",
+			"style": {
+				"navigationBarTitleText": "回响",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/match/success",
+			"style": {
+				"navigationBarTitleText": "匹配成功",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "回响",
+		"navigationBarBackgroundColor": "#0F172A",
+		"backgroundColor": "#0F172A"
+	},
+	"tabBar": {
+		"color": "#94A3B8",
+		"selectedColor": "#7C4DFF",
+		"backgroundColor": "#0F172A",
+		"borderStyle": "black",
+		"iconfontSrc": "",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/plaza/plaza",
+				"text": "广场"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的"
+			}
+		]
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"mood-tracker": "@/components/MoodTracker/MoodTracker.vue",
+			"mood-chart": "@/components/MoodChart/MoodChart.vue",
+			"diary-editor": "@/components/DiaryEditor/DiaryEditor.vue",
+			"memory-card": "@/components/MemoryCard/MemoryCard.vue"
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+    "name": "crushMatch",
+    "version": "1.0.0",
+    "description": "处理分享链接的匹配确认",
+    "main": "index.js",
+    "dependencies": {
+        "wx-server-sdk": "~2.6.3"
+    }
+}
